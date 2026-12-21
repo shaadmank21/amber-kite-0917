@@ -24,7 +24,7 @@ p{margin:0 0 1rem;max-width:68ch}
 ul{margin:0 0 1rem;padding-left:1.1rem}
 li{margin:.3rem 0}
 .top{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:2.5rem;align-items:end}
-.top img{width:100%;height:auto;border-radius:22px;background:linear-gradient(#17151A,#3a1c0e)}
+.top img{width:100%;height:auto;margin-top:2.5rem;border-radius:22px;background:linear-gradient(#17151A,#3a1c0e)}
 .g{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin:1.2rem 0}
 .c{border:1px solid var(--line);border-radius:16px;padding:1.3rem 1.4rem;background:rgba(255,255,255,.03)}
 .c>:last-child{margin-bottom:0}
@@ -39,5 +39,5 @@ dd{margin:0;color:var(--fg)}
 .btn{display:inline-block;background:#F26B21;color:#fff;font-weight:600;text-decoration:none;padding:.8rem 1.3rem;border-radius:99px;margin:0 .5rem .6rem 0}
 .btn.o{background:none;box-shadow:inset 0 0 0 1px rgba(255,255,255,.25)}
 footer{margin-top:4.5rem;border-top:1px solid var(--line);padding:2rem 0 3rem;color:var(--muted);font-size:.92rem}
-footer a{margin-right:1.2rem}
-@media (max-width:700px){.g,.top{grid-template-columns:1fr}.top img{max-width:320px}h1{margin-top:2.5rem}dl div{grid-template-columns:1fr}}
+footer a{display:inline-block;margin-right:1.2rem}
+@media (max-width:700px){.g,.top{grid-template-columns:1fr}.top{gap:1rem}.top img{max-width:320px;margin-top:0}h1{margin-top:2.5rem}dl div{grid-template-columns:1fr}}
